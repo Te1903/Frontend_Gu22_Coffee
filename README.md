@@ -59,7 +59,7 @@ Dự án tập trung vào việc đơn giản hóa quy trình gọi món, hạn 
 ## Cấu trúc dự án
 
 ```text
-GU22-Coffee/
+Frontend_Gu22_Coffee/
 ├── index.html
 ├── css/
 │   └── style.css
@@ -69,9 +69,6 @@ GU22-Coffee/
 │   ├── images/
 │   └── icons/
 └── README.md
-```
-
-> Lưu ý: Đây là cấu trúc tham khảo để trình bày README. Hãy đối chiếu với thư mục thực tế của dự án trước khi sử dụng.
 
 ## Cách chạy dự án
 
